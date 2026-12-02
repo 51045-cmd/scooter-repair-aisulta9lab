@@ -659,3 +659,8 @@ body:has(#theme-toggle:checked) .btn--accent {
     scroll-behavior: auto !important;
   }
 }
+
+/* Hero image fills its frame */
+.hero__media img {
+  width: 100%;
+}
