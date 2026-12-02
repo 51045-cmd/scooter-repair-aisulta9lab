@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Electric scooter repair workshop: fixed prices, warranty, courier pickup.">
+  <title>VoltFix — Electric Scooter Repair Workshop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Theme switch state (controlled by the label in the footer) -->
+  <input type="checkbox" id="theme-toggle" class="visually-hidden" aria-label="Switch dark theme">
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header">
+    <a href="#top" class="logo">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>VoltFix</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="visually-hidden" aria-label="Open menu">
+    <label for="menu-toggle" class="burger" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="nav" aria-label="Main navigation">
+      <ul class="nav__list">
+        <li><a href="#breakdowns">Breakdowns</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+      </ul>
+      <address class="nav__contact">
+        <a href="tel:+77001234567">+7 700 123 45 67</a>
+      </address>
+    </nav>
+
+    <a href="tel:+77001234567" class="btn btn--accent header__cta">Urgent Master Call</a>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <article class="hero__content">
+        <p class="hero__badge">⚡ Repair in 30 minutes</p>
+        <h1 id="hero-title" class="hero__title">
+          We Will Fix Your Electric Scooter in&nbsp;30&nbsp;Minutes with a&nbsp;Warranty
+        </h1>
+        <p class="hero__text">
+          Batteries, controllers, brakes and wheels. Fixed prices, original parts
+          and a free courier who picks up your scooter and brings it back.
+        </p>
+        <a href="#order" class="btn btn--accent btn--large">Call a Courier</a>
+      </article>
+      <figure class="hero__media">
+        <picture>
+          <source srcset="images/hero-repair.webp" type="image/webp">
+          <img src="images/hero-repair.svg" alt="A mechanic repairing an electric scooter" width="560" height="420">
+        </picture>
+      </figure>
+    </section>
+
+    <!-- ===== BREAKDOWNS / PRICES GRID ===== -->
+    <section class="prices" id="prices" aria-labelledby="prices-title">
+      <h2 id="prices-title" class="section-title">Typical Breakdowns &amp; Prices</h2>
+      <p class="section-subtitle" id="breakdowns">Fixed price and deadline — no hidden fees.</p>
+
+      <ul class="prices__grid">
+        <li>
+          <article class="card">
+            <img src="images/icon-battery.svg" alt="" class="card__icon" width="48" height="48">
+            <h3 class="card__title">Battery</h3>
+            <p class="card__text">Diagnostics, cell replacement, BMS repair, capacity restore.</p>
+            <p class="card__meta"><strong>from 15 000 ₸</strong><span>1–2 days</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/icon-controller.svg" alt="" class="card__icon" width="48" height="48">
+            <h3 class="card__title">Controller</h3>
+            <p class="card__text">Firmware, MOSFET replacement, board repair after water damage.</p>
+            <p class="card__meta"><strong>from 12 000 ₸</strong><span>1 day</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/icon-brake.svg" alt="" class="card__icon" width="48" height="48">
+            <h3 class="card__title">Braking System</h3>
+            <p class="card__text">Pads, discs, cable and hydraulic brake adjustment.</p>
+            <p class="card__meta"><strong>from 5 000 ₸</strong><span>30 minutes</span></p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/icon-wheel.svg" alt="" class="card__icon" width="48" height="48">
+            <h3 class="card__title">Wheels &amp; Tyres</h3>
+            <p class="card__text">Puncture repair, tube and tyre replacement, motor wheel service.</p>
+            <p class="card__meta"><strong>from 4 000 ₸</strong><span>30 minutes</span></p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== WARRANTY ===== -->
+    <section class="warranty" id="warranty" aria-labelledby="warranty-title">
+      <h2 id="warranty-title" class="section-title">Warranty &amp; Courier</h2>
+      <ul class="warranty__list">
+        <li><article><h3>6 months</h3><p>Warranty on every repair and installed part.</p></article></li>
+        <li><article><h3>Free courier</h3><p>Pickup and delivery within the city in 2 hours.</p></article></li>
+        <li><article><h3>Original parts</h3><p>Xiaomi, Ninebot, Kugoo, Dualtron and others.</p></article></li>
+      </ul>
+    </section>
+
+    <!-- ===== FEEDBACK / CALCULATION FORM ===== -->
+    <section class="order" id="order" aria-labelledby="order-title">
+      <h2 id="order-title" class="section-title">Calculate the Repair Cost</h2>
+      <p class="section-subtitle">Fill in the form — the master will call you back in 10 minutes.</p>
+
+      <form class="form" action="#" method="post">
+        <label class="form__field">
+          <span>Scooter Make/Model</span>
+          <input type="text" name="model" placeholder="Xiaomi Mi Pro 2" required minlength="2">
+          <small class="form__hint">Enter at least 2 characters</small>
+        </label>
+
+        <label class="form__field">
+          <span>Owner's Phone</span>
+          <input type="tel" name="phone" placeholder="+7 700 123 45 67" required
+                 pattern="\+?[0-9\s\-\(\)]{10,18}">
+          <small class="form__hint">Phone format: +7 700 123 45 67</small>
+        </label>
+
+        <label class="form__field">
+          <span>E-mail (optional)</span>
+          <input type="email" name="email" placeholder="you@example.com">
+          <small class="form__hint">Enter a valid e-mail</small>
+        </label>
+
+        <label class="form__field form__field--wide">
+          <span>Defect Description</span>
+          <textarea name="defect" rows="4" placeholder="Does not turn on, brake squeaks…" required minlength="10"></textarea>
+          <small class="form__hint">Describe the problem (min. 10 characters)</small>
+        </label>
+
+        <button type="submit" class="btn btn--accent btn--large form__submit">Get the Price</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <section class="footer__col" aria-labelledby="f-contacts">
+      <h2 id="f-contacts" class="footer__title">Workshop</h2>
+      <address>
+        Almaty, Abay Ave 150<br>
+        <a href="tel:+77001234567">+7 700 123 45 67</a><br>
+        <a href="mailto:info@voltfix.kz">info@voltfix.kz</a>
+      </address>
+    </section>
+
+    <section class="footer__col" aria-labelledby="f-hours">
+      <h2 id="f-hours" class="footer__title">Reception Schedule</h2>
+      <p>Mon–Fri: 09:00 – 20:00<br>Sat–Sun: 10:00 – 18:00</p>
+    </section>
+
+    <nav class="footer__col" aria-label="Footer navigation">
+      <h2 class="footer__title">Menu</h2>
+      <ul class="footer__links">
+        <li><a href="#breakdowns">Breakdowns</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+      </ul>
+    </nav>
+
+    <section class="footer__col" aria-labelledby="f-theme">
+      <h2 id="f-theme" class="footer__title">Theme</h2>
+      <label for="theme-toggle" class="theme-switch">
+        <span class="theme-switch__track"><span class="theme-switch__thumb"></span></span>
+        <span class="theme-switch__label">Dark / Neon mode</span>
+      </label>
+    </section>
+
+    <p class="footer__legal">
+      © 2026 VoltFix LLP. BIN 123456789012. All rights reserved.
+      <a href="#top">Privacy Policy</a>
+    </p>
+  </footer>
+
+  <!-- Thumb-zone CTA for mobile -->
+  <a href="#order" class="btn btn--accent mobile-cta">Call a Courier</a>
+</body>
+</html>
